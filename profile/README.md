@@ -13,9 +13,9 @@
 
 <p align="center">
   <a href="https://hekatekey.dev">Website</a> ·
-  <a href="https://windsock.psefia.com/docs.html">Documentation</a> ·
-  <a href="https://windsock.psefia.com/performance.md">Benchmarks vs Keycloak</a> ·
-  <a href="https://windsock.psefia.com/brand.html">Brand &amp; Press Kit</a> ·
+  <a href="https://hekatekey.dev/docs.html">Documentation</a> ·
+  <a href="https://hekatekey.dev/performance.md">Benchmarks vs Keycloak</a> ·
+  <a href="https://hekatekey.dev/brand.html">Brand &amp; Press Kit</a> ·
   <a href="mailto:admin@hekatekey.dev">Enterprise &amp; Design Partners</a>
 </p>
 
