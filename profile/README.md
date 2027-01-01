@@ -30,6 +30,17 @@
 - **One-Way Cascade Kill Switch:** `POST /organizations/current/agents/{id}/disable` (`200 OK`) immediately blocks the agent and delegated chains at the issuer and RFC 7662 introspection, emitting **CAEP `session-revoked` + RISC `account-disabled`** via SSF.
 - **Standards & Post-Quantum Moat:** **815/815** OIDF conformance runs (0 failures), **0.34 s** cold start & **26–98 MiB** RAM vs Keycloak 26.8.4 (**40.4 s**, **650–1,009 MiB**), **67,183 req/s** JWKS (`3.9×`), and native **NIST FIPS 203 & 204** (`X25519MLKEM768`, `ML-DSA-65/87`, `ML-KEM-768`) on constant-time `aws-lc-rs`.
 
+### Why Hekate
+
+Hekate is a Greek goddess of keys, doorways and crossroads. The Orphic Hymn
+calls her *kleidouchos*, the one who holds the key. Ovid gives her three faces,
+to watch the place where three roads meet. Hesiod says she gives a great catch
+easily, and as easily takes it away.
+
+HekateKey is our reading of that story: it keeps the keys, stands where a person,
+an AI agent and a service meet, and can take access back. Read the
+[full story and its sources](https://hekatekey.dev/brand.html#hekate).
+
 ---
 
 <sub>Code is open source under <strong>Apache-2.0</strong>. The <strong>HekateKey</strong> name, <code>hekatekey.dev</code>, and logos are proprietary trademarks — All Rights Reserved. Contact: <a href="mailto:admin@hekatekey.dev">admin@hekatekey.dev</a>.</sub>
